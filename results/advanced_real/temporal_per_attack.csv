@@ -1,0 +1,22 @@
+model,attack,n_test_flows,detection_rate,seen_in_training
+Decision Tree,Bot,194,0.0,False
+Decision Tree,DDoS,12802,0.6268551788783002,False
+Decision Tree,Infiltration,36,0.0,False
+Decision Tree,PortScan,14489,0.0009662502588170337,False
+Decision Tree,Web Attack - Brute Force,148,0.05405405405405406,False
+Decision Tree,Web Attack - Sql Injection,21,0.6190476190476191,False
+Decision Tree,Web Attack - XSS,65,0.0,False
+Random Forest,Bot,194,0.0,False
+Random Forest,DDoS,12802,0.6279487580065615,False
+Random Forest,Infiltration,36,0.0,False
+Random Forest,PortScan,14489,0.0009662502588170337,False
+Random Forest,Web Attack - Brute Force,148,0.013513513513513514,False
+Random Forest,Web Attack - Sql Injection,21,0.38095238095238093,False
+Random Forest,Web Attack - XSS,65,0.015384615384615385,False
+Logistic Regression,Bot,194,0.0,False
+Logistic Regression,DDoS,12802,0.6284174347758162,False
+Logistic Regression,Infiltration,36,0.0,False
+Logistic Regression,PortScan,14489,0.00993857409068949,False
+Logistic Regression,Web Attack - Brute Force,148,0.0,False
+Logistic Regression,Web Attack - Sql Injection,21,0.09523809523809523,False
+Logistic Regression,Web Attack - XSS,65,0.015384615384615385,False

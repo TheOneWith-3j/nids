@@ -1,0 +1,28 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and operating-system files
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# Local datasets and model binaries
+/data/raw/
+results/**/models/
+*.joblib
+results/**/run_config.json
+
+# Course-provided documents are not project source material
+/docs/*.pdf

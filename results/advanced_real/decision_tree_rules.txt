@@ -1,0 +1,106 @@
+|--- Bwd Packet Length Std <= 1495.29
+|   |--- Average Packet Size <= 7.71
+|   |   |--- Max Packet Length <= 4.50
+|   |   |   |--- Destination Port <= 80.50
+|   |   |   |   |--- Bwd Packets/s <= 0.08
+|   |   |   |   |   |--- min_seg_size_forward <= 30.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- min_seg_size_forward >  30.00
+|   |   |   |   |   |   |--- truncated branch of depth 15
+|   |   |   |   |--- Bwd Packets/s >  0.08
+|   |   |   |   |   |--- Flow Duration <= 1256.50
+|   |   |   |   |   |   |--- truncated branch of depth 10
+|   |   |   |   |   |--- Flow Duration >  1256.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- Destination Port >  80.50
+|   |   |   |   |--- Fwd Header Length <= 102.00
+|   |   |   |   |   |--- Fwd IAT Min <= 0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- Fwd IAT Min >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Fwd Header Length >  102.00
+|   |   |   |   |   |--- Bwd Packets/s <= 488.36
+|   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |--- Bwd Packets/s >  488.36
+|   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |--- Max Packet Length >  4.50
+|   |   |   |--- Bwd Header Length <= 22.00
+|   |   |   |   |--- Fwd Packet Length Std <= 3.38
+|   |   |   |   |   |--- Init_Win_bytes_forward <= 249.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- Init_Win_bytes_forward >  249.50
+|   |   |   |   |   |   |--- truncated branch of depth 15
+|   |   |   |   |--- Fwd Packet Length Std >  3.38
+|   |   |   |   |   |--- Destination Port <= 234.50
+|   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |--- Destination Port >  234.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- Bwd Header Length >  22.00
+|   |   |   |   |--- Init_Win_bytes_forward <= 0.50
+|   |   |   |   |   |--- Destination Port <= 261.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Destination Port >  261.50
+|   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- Init_Win_bytes_forward >  0.50
+|   |   |   |   |   |--- Fwd PSH Flags <= 0.50
+|   |   |   |   |   |   |--- truncated branch of depth 14
+|   |   |   |   |   |--- Fwd PSH Flags >  0.50
+|   |   |   |   |   |   |--- truncated branch of depth 2
+|   |--- Average Packet Size >  7.71
+|   |   |--- Destination Port <= 32.00
+|   |   |   |--- Fwd IAT Min <= 2.50
+|   |   |   |   |--- Fwd IAT Max <= 1730522.50
+|   |   |   |   |   |--- Init_Win_bytes_forward <= 239.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Init_Win_bytes_forward >  239.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Fwd IAT Max >  1730522.50
+|   |   |   |   |   |--- Fwd IAT Max <= 2496729.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Fwd IAT Max >  2496729.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- Fwd IAT Min >  2.50
+|   |   |   |   |--- min_seg_size_forward <= 26.00
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- min_seg_size_forward >  26.00
+|   |   |   |   |   |--- Fwd Header Length.1 <= 896.00
+|   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |--- Fwd Header Length.1 >  896.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- Destination Port >  32.00
+|   |   |   |--- Bwd IAT Std <= 27850000.00
+|   |   |   |   |--- Packet Length Mean <= 5.67
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Packet Length Mean >  5.67
+|   |   |   |   |   |--- Bwd Packet Length Std <= 1299.13
+|   |   |   |   |   |   |--- truncated branch of depth 15
+|   |   |   |   |   |--- Bwd Packet Length Std >  1299.13
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- Bwd IAT Std >  27850000.00
+|   |   |   |   |--- Total Length of Bwd Packets <= 18.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Total Length of Bwd Packets >  18.00
+|   |   |   |   |   |--- Bwd Packet Length Mean <= 1173.27
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- Bwd Packet Length Mean >  1173.27
+|   |   |   |   |   |   |--- truncated branch of depth 2
+|--- Bwd Packet Length Std >  1495.29
+|   |--- Destination Port <= 261.50
+|   |   |--- Subflow Bwd Packets <= 11.50
+|   |   |   |--- Init_Win_bytes_backward <= 7891.00
+|   |   |   |   |--- Total Length of Bwd Packets <= 10615.50
+|   |   |   |   |   |--- Average Packet Size <= 719.20
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Average Packet Size >  719.20
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Total Length of Bwd Packets >  10615.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- Init_Win_bytes_backward >  7891.00
+|   |   |   |   |--- class: 0
+|   |   |--- Subflow Bwd Packets >  11.50
+|   |   |   |--- class: 0
+|   |--- Destination Port >  261.50
+|   |   |--- Bwd Header Length <= 8936.00
+|   |   |   |--- class: 0
+|   |   |--- Bwd Header Length >  8936.00
+|   |   |   |--- class: 1

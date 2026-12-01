@@ -1,0 +1,9 @@
+feature,TP (attack caught),FN (attack missed),TN (benign ok),FP (false alarm)
+Destination Port,80.0,80.0,123.0,80.0
+Total Length of Bwd Packets,318.82785,1284.905,978.5827,2519.7705
+Average Packet Size,23.565254,207.06047,191.94304,338.63147
+Total Length of Fwd Packets,175.46786,396.89966,359.77274,506.90088
+Flow IAT Mean,10295.498,20869.428,21283.447,28619.982
+Fwd IAT Mean,12185.026,23997.562,24817.871,32782.555
+Bwd Packet Length Max,43.011986,551.1306,388.43878,1413.9094
+Total Fwd Packets,5.0,6.0,4.0,7.5

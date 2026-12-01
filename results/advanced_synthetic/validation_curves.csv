@@ -1,0 +1,11 @@
+curve,value,train_f1,val_f1
+Decision Tree: max_depth,2.0,0.4535483870967742,0.45102139295480137
+Decision Tree: max_depth,5.0,0.6728296674104771,0.6501057082452432
+Decision Tree: max_depth,10.0,0.7503131524008351,0.6553613357683277
+Decision Tree: max_depth,20.0,0.8885915021746403,0.6367713004484304
+Decision Tree: min_samples_leaf (no depth limit),1.0,1.0,0.578980490874764
+Decision Tree: min_samples_leaf (no depth limit),10.0,0.8073986450155931,0.6104868913857678
+Decision Tree: min_samples_leaf (no depth limit),100.0,0.6995783194487298,0.6558223599277047
+Random Forest: n_estimators,1.0,0.821574705517669,0.49318463444857497
+Random Forest: n_estimators,10.0,0.9633656957928802,0.5158764680295781
+Random Forest: n_estimators,30.0,0.996109925963107,0.5466893039049237

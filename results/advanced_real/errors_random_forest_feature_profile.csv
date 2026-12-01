@@ -1,0 +1,9 @@
+feature,TP (attack caught),FN (attack missed),TN (benign ok),FP (false alarm)
+Bwd Packet Length Std,1495.7224,0.0,0.0,0.0
+Average Packet Size,677.7222,9.0,76.166664,3.0
+Bwd Packet Length Mean,1288.3334,6.0,80.0,6.0
+Packet Length Variance,1.2694264e+06,0.0,871.1111,5.3333335
+Packet Length Mean,631.5263,6.0,60.0,2.5714285
+Destination Port,80.0,444.0,80.0,1088.0
+Fwd Packet Length Max,20.0,6.0,41.0,0.0
+Max Packet Length,2920.0,6.0,95.0,6.0

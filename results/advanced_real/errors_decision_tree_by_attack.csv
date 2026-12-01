@@ -1,0 +1,15 @@
+attack,n_test_flows,missed,miss_rate
+Web Attack - Sql Injection,3,1,0.3333333333333333
+Infiltration,10,3,0.3
+Bot,46,7,0.15217391304347827
+Web Attack - Brute Force,35,1,0.02857142857142857
+DoS slowloris,111,2,0.018018018018018018
+DoS GoldenEye,220,1,0.004545454545454545
+DDoS,2578,6,0.0023273855702094647
+PortScan,2866,4,0.0013956734124214933
+DoS Hulk,3522,1,0.00028392958546280523
+DoS Slowhttptest,107,0,0.0
+FTP-Patator,137,0,0.0
+Heartbleed,1,0,0.0
+SSH-Patator,80,0,0.0
+Web Attack - XSS,18,0,0.0

@@ -1,0 +1,73 @@
+{
+  "best_params": {
+    "Decision Tree": {
+      "max_depth": 15,
+      "min_samples_leaf": 1,
+      "class_weight": "balanced"
+    },
+    "Random Forest": {
+      "n_estimators": 30,
+      "max_depth": null,
+      "class_weight": null
+    }
+  },
+  "metrics": {
+    "Decision Tree": {
+      "accuracy": 0.8390170511534604,
+      "precision": 0.570649704679691,
+      "recall": 0.7874608150470219,
+      "f1": 0.6617492096944152,
+      "roc_auc": 0.8268898311454607,
+      "fpr": 0.14809590973201692,
+      "fnr": 0.21253918495297805,
+      "tn": 5436,
+      "fp": 945,
+      "fn": 339,
+      "tp": 1256,
+      "train_time_s": 1.4123327500000187,
+      "predict_time_s": 0.0018075409999482872,
+      "predict_time_per_1000_flows_ms": 0.22662249247094873,
+      "total_tree_nodes": 1439
+    },
+    "Random Forest": {
+      "accuracy": 0.8758776328986961,
+      "precision": 0.8720787207872078,
+      "recall": 0.4445141065830721,
+      "f1": 0.5888704318936877,
+      "roc_auc": 0.870908835448498,
+      "fpr": 0.016298385832941544,
+      "fnr": 0.5554858934169279,
+      "tn": 6277,
+      "fp": 104,
+      "fn": 886,
+      "tp": 709,
+      "train_time_s": 0.7290362500000356,
+      "predict_time_s": 0.01397733299995707,
+      "predict_time_per_1000_flows_ms": 1.7524238966846877,
+      "total_tree_nodes": 105262
+    }
+  },
+  "split_sizes": {
+    "train": 23926,
+    "validation": 7976,
+    "test": 7976
+  },
+  "cleaning": {
+    "rows_raw": 40400,
+    "dropped_columns": [
+      "Flow ID",
+      "Source IP",
+      "Source Port",
+      "Destination IP",
+      "Timestamp"
+    ],
+    "rows_dropped_missing_or_inf": 122,
+    "rows_dropped_duplicates": 400,
+    "rows_clean": 39878,
+    "n_features": 78,
+    "benign_rows": 31903,
+    "malicious_rows": 7975
+  },
+  "constant_columns_removed": [],
+  "synthetic_data": true
+}

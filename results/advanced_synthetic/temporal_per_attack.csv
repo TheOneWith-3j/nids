@@ -1,0 +1,22 @@
+model,attack,n_test_flows,detection_rate,seen_in_training
+Decision Tree,Bot,201,0.4975124378109453,True
+Decision Tree,DDoS,962,0.7110187110187111,True
+Decision Tree,DoS Hulk,1187,0.8390901432181971,True
+Decision Tree,FTP-Patator,317,0.6088328075709779,True
+Decision Tree,PortScan,756,0.9285714285714286,True
+Decision Tree,SSH-Patator,292,0.8595890410958904,True
+Decision Tree,Web Attack - Brute Force,192,0.8645833333333334,True
+Random Forest,Bot,201,0.004975124378109453,True
+Random Forest,DDoS,962,0.19542619542619544,True
+Random Forest,DoS Hulk,1187,0.3892165122156698,True
+Random Forest,FTP-Patator,317,0.1892744479495268,True
+Random Forest,PortScan,756,0.917989417989418,True
+Random Forest,SSH-Patator,292,0.6541095890410958,True
+Random Forest,Web Attack - Brute Force,192,0.3645833333333333,True
+Logistic Regression,Bot,201,0.417910447761194,True
+Logistic Regression,DDoS,962,0.6715176715176715,True
+Logistic Regression,DoS Hulk,1187,0.5720303285593934,True
+Logistic Regression,FTP-Patator,317,0.9085173501577287,True
+Logistic Regression,PortScan,756,0.9338624338624338,True
+Logistic Regression,SSH-Patator,292,0.8801369863013698,True
+Logistic Regression,Web Attack - Brute Force,192,0.5260416666666666,True
